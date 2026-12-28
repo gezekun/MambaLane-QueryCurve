@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+
+cache/
+results/
+logs/
+release_weights/*.pkl
